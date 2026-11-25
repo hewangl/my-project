@@ -1,0 +1,35 @@
+﻿# 依赖
+node_modules/
+.pnp
+.pnp.js
+
+# 构建产物
+dist/
+build/
+out/
+*.exe
+*.dll
+
+# 环境与密钥
+.env
+.env.local
+*.pem
+*.key
+
+# 日志与缓存
+*.log
+npm-debug.log*
+.cache/
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
